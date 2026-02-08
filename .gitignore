@@ -1,0 +1,10 @@
+Project.md
+node_modules/
+dist/   
+build/      
+*.log
+*.env
+.DS_Store
+package-lock.json
+yarn.lock
+package.json
